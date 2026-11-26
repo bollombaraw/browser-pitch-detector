@@ -1,0 +1,59 @@
+{
+  "name": "browser-pitch-detector",
+  "version": "0.1.0",
+  "description": "Pitch and note detection from the browser microphone: a dependency-free tuner engine for guitar and ukulele, built on the McLeod Pitch Method.",
+  "keywords": [
+    "pitch-detection",
+    "pitch-detection-javascript",
+    "tuner",
+    "guitar-tuner",
+    "ukulele-tuner",
+    "microphone",
+    "web-audio",
+    "mcLeod-pitch-method",
+    "frequency-detection",
+    "typescript",
+    "browser"
+  ],
+  "homepage": "https://github.com/bollombaraw/browser-pitch-detector#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bollombaraw/browser-pitch-detector.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bollombaraw/browser-pitch-detector/issues"
+  },
+  "license": "MIT",
+  "author": "bollombaraw (https://github.com/bollombaraw)",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run build && node --test \"tests/**/*.test.js\"",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

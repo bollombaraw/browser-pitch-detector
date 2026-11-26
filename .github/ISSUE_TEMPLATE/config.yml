@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about usage
+    url: https://guitartuner.online/contact
+    about: Ask through the contact form of GuitarTuner.online, the site this library comes from.

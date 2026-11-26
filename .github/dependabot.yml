@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Development tools: one pull request a month for all of them together.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      development-dependencies:
+        dependency-type: development
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

@@ -1,0 +1,5 @@
+# Generated files
+dist/
+_site/
+coverage/
+package-lock.json
