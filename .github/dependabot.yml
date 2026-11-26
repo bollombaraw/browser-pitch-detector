@@ -8,6 +8,12 @@ updates:
     groups:
       development-dependencies:
         dependency-type: development
+    ignore:
+      # typescript-eslint still runs on the TypeScript 6 API, which TypeScript 7 (the native port) does not
+      # ship, so `npm run lint` fails on 7.x. 6.x minor and patch updates still come through.
+      # https://github.com/typescript-eslint/typescript-eslint/issues/10940
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:
